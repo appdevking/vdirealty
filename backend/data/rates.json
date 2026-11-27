@@ -1,14 +1,1 @@
-{
-  "rates": {
-    "thirtyYear": {
-      "value": 7.28,
-      "weekOf": "2026-11-19"
-    },
-    "fifteenYear": {
-      "value": 6.66,
-      "weekOf": "2026-11-19"
-    }
-  },
-  "source": "Freddie Mac Primary Mortgage Market Survey",
-  "updatedAt": "2026-11-20T17:22:50Z"
-}
+{"rates":{"thirtyYear":{"value":7.21,"weekOf":"2026-11-25"},"fifteenYear":{"value":6.54,"weekOf":"2026-11-25"}},"source":"Freddie Mac Primary Mortgage Market Survey","updatedAt":"2026-11-27T16:22:53Z"}
